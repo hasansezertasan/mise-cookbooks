@@ -199,44 +199,45 @@ url = "https://github.com/akiomik/mado/releases/download/v0.4.0/mado-Windows-msv
 url_api = "https://api.github.com/repos/akiomik/mado/releases/assets/680622625"
 
 [[tools.hk]]
-version = "2.11.0"
+version = "2.20.0"
 backend = "aqua:jdx/hk"
+unsupported_platforms = ["macos-x64"]
 
 [tools.hk."platforms.linux-arm64"]
-checksum = "sha256:49cbba44159c17a760319ccfcca0fe4a07fa716f217c157ea734923160b8acb9"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007099"
+checksum = "sha256:b2495e12a4cd8d163d1b98f3b6f530e2a3829fbfddf110aea0d2345f661bb93e"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241767"
+provenance = "github-attestations"
 
 [tools.hk."platforms.linux-arm64-musl"]
-checksum = "sha256:49cbba44159c17a760319ccfcca0fe4a07fa716f217c157ea734923160b8acb9"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007099"
+checksum = "sha256:b2495e12a4cd8d163d1b98f3b6f530e2a3829fbfddf110aea0d2345f661bb93e"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241767"
+provenance = "github-attestations"
 
 [tools.hk."platforms.linux-x64"]
-checksum = "sha256:a461eb97df8e60c4447d1fdaa74a3d31598d7aba0d7a68ceebad0ff0405c3b5b"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007144"
+checksum = "sha256:cb725f60196130667a3345a16ecbb9fbfe2c0cac0d1febf5dfc5c6cfaf8eaef2"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242143"
+provenance = "github-attestations"
 
 [tools.hk."platforms.linux-x64-musl"]
-checksum = "sha256:a461eb97df8e60c4447d1fdaa74a3d31598d7aba0d7a68ceebad0ff0405c3b5b"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007144"
+checksum = "sha256:cb725f60196130667a3345a16ecbb9fbfe2c0cac0d1febf5dfc5c6cfaf8eaef2"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242143"
+provenance = "github-attestations"
 
 [tools.hk."platforms.macos-arm64"]
-checksum = "sha256:65cc3490e93522b55abe8ae42c2b5ffe452f9fe58282455ad59d10bc0deab272"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007103"
+checksum = "sha256:9fb30b40eac5f126f770b0d3b2b37a039ce3edccfdfa587a86a5cdeaa863b32d"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241509"
+provenance = "github-attestations"
 
 [tools.hk."platforms.windows-x64"]
-checksum = "sha256:cb62de9ffb3d8265c513f194769c7b5575671f7bbfad3fab9529db54a0a32e14"
-checksum_source = "mise-versions"
-url = "https://github.com/jdx/hk/releases/download/v2.11.0/hk-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/698007111"
+checksum = "sha256:6298dc3fe9bab106dec34c1a54b4dc809bf540dd246f71554d7977d0ba6f3758"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242000"
+provenance = "github-attestations"
 
 [[tools.markdownlint-cli2]]
 version = "0.23.3"
